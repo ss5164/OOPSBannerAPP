@@ -1,0 +1,19 @@
+### VS Codde ###
+.vscode/
+
+#Compiled class file
+*.class
+*.jar
+*.log
+
+# Other File Exclusions
+.DS_Store
+*.iml
+
+# BUild FOrlders Exclusion
+.idea/
+target/
+bin/
+out/
+build/
+dist/
